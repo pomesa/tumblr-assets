@@ -6,7 +6,7 @@
 .favorite-btn-icon, .fellow-btn-icon {
   color: var(--dm-red-text, #ff2fff);
 }
-.patch, input[type="text"], input[type="email"], input[type="password"], input[type="date"], input[type="url"], textarea, .favorite-btn, .fellow-btn, .profile-name, .profile-fact-value, .profile-status-text, .link-btn, .poll-result-text, .profile-username, .profile-fact-label, .interest-tag, .profile-avatar, .profiring-widget, .profiring-name, .profile-link {
+.patch, input[type="text"], textarea, .favorite-btn, .fellow-btn, .profile-name, .profile-fact-value, .profile-status-text, .link-btn, .poll-result-text, .profile-username, .profile-fact-label, .interest-tag, .profile-avatar, .profiring-widget, .profiring-name, .profile-link, .photo-grid img {
   color: #d3d3d3;
   background: #483fb1;
   border: 2px solid #ff2fff;
