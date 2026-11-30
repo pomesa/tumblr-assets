@@ -1,0 +1,17 @@
+.patch-title, .btn, .profiring-arrow {
+  background: #ff2fff;
+  border: none;
+  box-shadow: none;
+}
+.favorite-btn-icon, .fellow-btn-icon {
+  color: var(--dm-red-text, #ff2fff);
+}
+.patch, input[type="text"], input[type="email"], input[type="password"], input[type="date"], input[type="url"], textarea, .favorite-btn, .fellow-btn, .profile-name, .profile-fact-value, .profile-status-text, .link-btn, .poll-result-text, .profile-username, .profile-fact-label, .interest-tag, .profile-avatar, .profiring-widget, .profiring-name, .profile-link {
+  color: #d3d3d3;
+  background: #483fb1;
+  border: 2px solid #ff2fff;
+  box-shadow: none;
+}
+.profile-fact-label, .profile-username, .profile-name, .profile-avatar {
+  border: none;
+}
