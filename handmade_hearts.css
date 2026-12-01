@@ -22,3 +22,6 @@
 .profile-fact-value, .poll-result-text {
   padding-left: 10px;
 }
+.profile-status-text {
+  padding: 10px;
+}
