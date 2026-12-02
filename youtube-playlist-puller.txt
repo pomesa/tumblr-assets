@@ -1,27 +1,42 @@
 
 (() => {
-    const videos = [...document.querySelectorAll("yt-lockup-view-model")]
+    const videos = [...document.querySelectorAll("ytd-playlist-video-renderer")]
         .map(video => {
+            // Find the actual video link, not the thumbnail or Play All link
             const link = video.querySelector(
-                "a.ytLockupMetadataViewModelTitle, h3 a"
+                'a#wc-endpoint[href*="/watch?v="], a#video-title[href*="/watch?v="], a[href*="/watch?v="]'
             );
 
             if (!link) return null;
 
-            const url = new URL(link.href, location.origin);
+            const url = new URL(link.href);
+            const id = url.searchParams.get("v");
 
-            return {
-                id: url.searchParams.get("v"),
-                title: (link.title || link.textContent).trim()
-            };
+            if (!id) return null;
+
+            const title =
+                video.querySelector("#video-title")?.textContent.trim() ||
+                link.getAttribute("title") ||
+                link.textContent.trim();
+
+            if (!title) return null;
+
+            return { id, title };
         })
-        .filter(v => v && v.id);
+        .filter(Boolean);
+
+    // Remove duplicate video IDs
+    const uniqueVideos = [...new Map(
+        videos.map(video => [video.id, video])
+    ).values()];
 
     console.log(
-        videos
-            .map(v => `{ id: "${v.id}", title: "${v.title.replace(/\\/g, '\\\\').replace(/"/g, '\\"')}" },`)
-            .join("\n")
+        uniqueVideos.map(v =>
+            `{ id: "${v.id}", title: ${JSON.stringify(v.title)} },`
+        ).join("\n")
     );
 
-    return videos;
+    console.log(`Extracted ${uniqueVideos.length} videos`);
+
+    return uniqueVideos;
 })();
