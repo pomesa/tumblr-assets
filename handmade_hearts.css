@@ -26,5 +26,12 @@
   padding: 10px;
 }
 .profiring-widgets {
-  margin: 8px 0 8px 0;
+  border: 8px solid #483fb1;
+  border-left-width: 2px;
+  border-right-width: 2px;
+  border-left-color: #ff2fff;
+  border-right-color: #ff2fff;
+  background: #483fb1;
+  margin: 0;
+  gap: 8px;
 }
