@@ -1,8 +1,8 @@
 /* ========================= 
    Used for status.cafe
 ========================= */ 
-:root{/*Pastel Goth*/
-  --text-color: #d3d3d3;/*Never changes*/
+:root{
+  --text-color: #d3d3d3;
   --primary-color: #483fb1;
   --accent-color: #ff2fff;
   --overlay-color: rgba(101, 84, 138, 0.8);
