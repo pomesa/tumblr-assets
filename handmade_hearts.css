@@ -1,7 +1,10 @@
-.patch-title, .btn, .profiring-arrow, .poll-result--picked .poll-result-fill {
+.patch-title, .btn, .profiring-arrow, .poll-result-fill {
   background: #ff2fff;
   border: none;
   box-shadow: none;
+}
+.poll-result--picked {
+background: none;
 }
 .favorite-btn-icon, .fellow-btn-icon, .poll-result-heart, .poll-link-heart {
   color: var(--dm-red-text, #ff2fff);
