@@ -1,5 +1,5 @@
 .patch-title, .btn, .profiring-arrow, .poll-result-fill {
-  background: #ff2fff;
+  background: #ac00fc;
   border: none;
   box-shadow: none;
 }
@@ -7,12 +7,12 @@
 background: none;
 }
 .favorite-btn-icon, .fellow-btn-icon, .poll-result-heart, .poll-link-heart {
-  color: var(--dm-red-text, #ff2fff);
+  color: var(--dm-red-text, #ac00fc);
 }
 .patch, input[type="text"], textarea, .favorite-btn, .fellow-btn, .profile-name, .profile-fact-value, .profile-status-text, .link-btn, .poll-result-text, .profile-username, .profile-fact-label, .interest-tag, .profile-avatar, .profiring-widget, .profiring-name, .profile-link, .photo-grid img {
-  color: #d3d3d3;
-  background: #483fb1;
-  border: 2px solid #ff2fff;
+  color: #FFF8E7;
+  background: #06004f;
+  border: 2px solid #ac00fc;
   box-shadow: none;
 }
 .profile-fact-label, .profile-username, .profile-name, .profile-avatar {
@@ -29,12 +29,15 @@ background: none;
   padding: 10px;
 }
 .profiring-widgets {
-  border: 8px solid #483fb1;
+  border: 8px solid #06004f;
   border-left-width: 2px;
   border-right-width: 2px;
-  border-left-color: #ff2fff;
-  border-right-color: #ff2fff;
-  background: #483fb1;
-  margin: 0;
+  border-left-color: #ac00fc;
+  border-right-color: #ac00fc;
+  background: #06004f;
+  margin-bottom: 0;
   gap: 8px;
 }
+.profile-avatar {
+  width: 200px;
+  height: 200px;}
