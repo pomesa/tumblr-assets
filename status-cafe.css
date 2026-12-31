@@ -2,16 +2,16 @@
    Used for status.cafe
 ========================= */ 
 :root{
-  --text-color: #d3d3d3;
-  --primary-color: #483fb1;
-  --accent-color: #ff2fff;
-  --overlay-color: rgba(101, 84, 138, 0.8);
-  --background-image: url("https://i.imgur.com/5KOvzzJ.gif");
-  --background-image-still: url("https://pomesa.neocities.org/assets/img/backgrounds/pastel.png");
+  --text-color: #FFF8E7;
+  --primary-color: #06004f;
+  --accent-color: #ac00fc;
+  --overlay-color: rgba(28, 66, 94, 0.8);
+  --background-image: url("https://i.imgur.com/WJCGwcJ.gif");
+  --background-image-still: url("https://pomesa.neocities.org/assets/img/backgrounds/space.png");
   --current-background: var(--background-image);
-  --cursor-image: url(https://pomesa.neocities.org/assets/img/cursor.png);
-  --click-image: url(https://64.media.tumblr.com/179de0f393cc90fb96e05f29236fcc82/1ca01790d8fffe0a-66/s640x960/d3ebd289efd3319db326a0c982a3c05a442e7c48.gif),auto;
-  --header-graphic: url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/cf2836cb-5893-4a6c-b156-5a89d94fc721/db47g1s-95961fde-f942-438a-bdae-7171b5e8d9e9.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9jZjI4MzZjYi01ODkzLTRhNmMtYjE1Ni01YTg5ZDk0ZmM3MjEvZGI0N2cxcy05NTk2MWZkZS1mOTQyLTQzOGEtYmRhZS03MTcxYjVlOGQ5ZTkuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.3bgRz4wDId0g4v4zGCpts7yFlZRlm_TpvP6XotJgVA8");
+  --cursor-image: url(https://pomesa.neocities.org/assets/img/spacecursor.png);
+  --click-image: url(https://64.media.tumblr.com/ce73fa30e4f8988bfcfc8bb21ba6ab80/e9cbf4a284353a66-13/s1280x1920/bc19cca9f97c24a81c7d94e23ae4c63ff3b7a275.gif),auto;
+  --header-graphic: url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/cf2836cb-5893-4a6c-b156-5a89d94fc721/db47ro2-d3d7f239-c4e2-4ea4-9533-845fdeafefcc.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9jZjI4MzZjYi01ODkzLTRhNmMtYjE1Ni01YTg5ZDk0ZmM3MjEvZGI0N3JvMi1kM2Q3ZjIzOS1jNGUyLTRlYTQtOTUzMy04NDVmZGVhZmVmY2MuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.nDqmCxcb5dY5c41G__cyl4piGiqZtetW9KEi0xIIHwM");
   --banner-graphic: url("https://64.media.tumblr.com/cbe5fd85351a556831b3c00b2c677222/3335549b2a9c905a-08/s2048x3072/5dd57baa046bc9cb200d882433609c51b8b65eb4.pnj");
   }
    
@@ -29,7 +29,7 @@
 }
 
 body {
-  background-image: url("https://pomesa.neocities.org/assets/img/backgrounds/pastel.png");
+  background-image: var(--background-image-still);
   background-color: var(--primary-color);
   color: var(--text-color);
   font-family: 'pixelthin';
