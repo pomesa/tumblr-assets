@@ -126,12 +126,13 @@ dl {
 }
 
 dt {
-  margin-bottom: calc(0.25rem * 2);
+  /*margin-bottom: calc(0.25rem * 2);
   color: var(--accent-color);
   font-size: 0.875rem;
   font-weight: 500;
   line-height: calc(1.25 / 0.875);
-  text-transform: uppercase;
+  text-transform: uppercase;*/
+  display: none;
 }
 
 dd {
