@@ -116,7 +116,6 @@ section:first-of-type p {
   width: calc(0.25rem * 48);
   height: calc(0.25rem * 48);
   max-width: none;
-  background-color: var(--primary-color);
 }
 
 dl {
