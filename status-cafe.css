@@ -139,11 +139,11 @@ dd {
   margin-bottom: 0px;
 }
 
-dd:not(:nth-last-child(1)) {
+/*dd:not(:nth-last-child(1)) {
   margin-bottom: calc(0.25rem * 4);
   border-bottom: 1px solid var(--accent-color);
   padding-bottom: calc(0.25rem * 4);
-}
+}*/
 
 .status {
   margin-bottom: calc(0.25rem * 4);
@@ -178,4 +178,8 @@ dd:not(:nth-last-child(1)) {
 
 .status-content::after {
   content: '"';
+}
+
+.email {
+  display:none;
 }
